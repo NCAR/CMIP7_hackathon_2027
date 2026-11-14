@@ -9,6 +9,10 @@
 - name: "Spark Climate Solutions"
   logo: "logos/spark_logo.png"
   url: "https://www.sparkclimate.org/"
+- name: "Schmidt Sciences"
+  logo: "logos/Schmidt_Sciences_wordmark_trimmed.png"   # whitespace-trimmed copy of Schmidt_Sciences_wordmark.png
+  fill: true   # wide wordmark, so trim padding to keep the text legible
+  url: "https://www.schmidtsciences.org/"
 - name: "NSF National Center for Atmospheric Research"
   logo: "logos/logo-ncar.avif"
   url: "https://ncar.ucar.edu/"
