@@ -13,5 +13,5 @@
   content: ""
 - id: data
   title: "Data"
-  content: ""
-  include: observations.html
+  content: |
+    - [Observations](observations/): observational datasets on GLADE and GDEX

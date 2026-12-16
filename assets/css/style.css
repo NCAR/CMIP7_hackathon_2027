@@ -176,7 +176,8 @@ a:hover { color: var(--accent-dark); }
 .hero-note a { color: #fff; font-weight: 600; }
 
 /* Data tables on the participants page */
-.data-subhead { font-size: 1rem; margin: 28px 0 8px; }
+.data-subhead { font-size: 1.3rem; margin: 32px 0 8px; }
+.breadcrumb { margin: 0 0 12px; font-size: 15px; }
 .data-group summary .muted { font-weight: 400; }
 .table-wrap { overflow-x: auto; margin-top: 10px; }
 .data-table { width: 100%; border-collapse: collapse; font-size: 14px; }

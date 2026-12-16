@@ -1,5 +1,19 @@
+---
+layout: default
+title: Observations
+permalink: /participants/observations/
+---
+<div class="construction-banner" role="note">
+  <strong>This page is under construction.</strong> Information will be added as details are confirmed.
+</div>
+<section class="section">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="{{ '/participants/#data' | relative_url }}">← Information for participants</a></p>
+    <h1 class="page-title">Observations</h1>
+    <p class="muted">Observational datasets available to participants at the Boulder hub.</p>
+    <div class="data-page">
 {% assign obs = site.data.observations %}
-<h3 class="subhead">Observations</h3>
+<h2 class="data-subhead">On GLADE</h2>
 <p>A collection of observational datasets is available on GLADE under <code>{{ obs.local.base }}</code>. Paths below are relative to that folder. Click a topic to see what's there.</p>
 {% for g in obs.local.groups %}
   <details class="faq data-group">
@@ -17,7 +31,7 @@
   </details>
 {% endfor %}
 
-<h4 class="data-subhead">On GDEX</h4>
+<h2 class="data-subhead">On GDEX</h2>
 <p>Widely used reanalyses are also available in full from NCAR's <a href="https://gdex.ucar.edu">Geoscience Data Exchange (GDEX)</a>, and on GLADE at the paths below.</p>
 <div class="table-wrap">
   <table class="data-table">
@@ -29,3 +43,6 @@
     </tbody>
   </table>
 </div>
+    </div>
+  </div>
+</section>
