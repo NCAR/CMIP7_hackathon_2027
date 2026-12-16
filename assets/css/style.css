@@ -150,3 +150,27 @@ a:hover { color: var(--accent-dark); }
 .prose h1 { font-size: 2rem; margin-top: 0; }
 
 .site-footer { border-top: 1px solid var(--border); padding: 24px 0; font-size: 15px; color: var(--muted); }
+
+/* Participants page: side panel + content */
+.page-title { font-size: 2rem; margin: 0 0 8px; }
+.with-sidebar { display: grid; grid-template-columns: 220px 1fr; gap: 40px; margin-top: 32px; align-items: start; }
+.sidebar { position: sticky; top: 76px; font-size: 15px; }
+.sidebar-label { text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
+.sidebar ul { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--border); }
+.sidebar a { display: block; padding: 5px 0 5px 14px; margin-left: -2px; border-left: 2px solid transparent; color: var(--muted); text-decoration: none; }
+.sidebar a:hover { color: var(--accent); }
+.sidebar a.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+.info-section { scroll-margin-top: 76px; padding-bottom: 32px; margin-bottom: 32px; border-bottom: 1px solid var(--border); }
+.info-section:last-child { border-bottom: 0; }
+.info-section h2 { font-size: 1.5rem; margin: 0 0 12px; }
+.hub-info { margin-top: 12px; padding: 16px 20px; }
+.hub-info p { margin: 0 0 8px; }
+.hub-info p:last-child { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .with-sidebar { grid-template-columns: 1fr; gap: 24px; }
+  .sidebar { position: static; background: var(--bg-alt); border-radius: 10px; padding: 16px; }
+}
+
+/* Hero link to the participants page */
+.hero-note { margin: 0 0 8px; }
+.hero-note a { color: #fff; font-weight: 600; }

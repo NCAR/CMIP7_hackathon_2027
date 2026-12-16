@@ -1,0 +1,41 @@
+# Sections of the "Information for participants" page (/participants/).
+# Each section appears in the page and in its side panel, in this order.
+#   id:      the anchor used in links (participants/#id); letters, digits and dashes only
+#   title:   heading shown on the page and in the side panel
+#   content: text for the section, in Markdown. Leave it empty ("") to show
+#            "Details coming soon."
+#   hubs:    optional. Give it to show a separate block for each hub.
+#            Leave a hub's text empty ("") to show "Details coming soon."
+# Anything committed here is visible to anyone who views the repository.
+- id: before-you-arrive
+  title: "Before you arrive"
+  content: ""
+- id: travel
+  title: "Travel and visas"
+  content: ""
+- id: venue
+  title: "Venue and arrival"
+  content: ""
+  hubs:
+    Boulder: ""
+    Taipei: ""
+    Tokyo: ""
+- id: accommodation
+  title: "Accommodation"
+  content: ""
+  hubs:
+    Boulder: ""
+    Taipei: ""
+    Tokyo: ""
+- id: projects
+  title: "Projects and teams"
+  content: ""
+- id: schedule
+  title: "Schedule"
+  content: "See the [schedule on the main page](../#schedule)."
+- id: communication
+  title: "Communication"
+  content: "Questions? Contact the organizers for your hub, listed on the [main page](../#organizers)."
+- id: code-of-conduct
+  title: "Code of conduct"
+  content: ""

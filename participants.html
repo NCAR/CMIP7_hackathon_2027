@@ -1,0 +1,67 @@
+---
+layout: default
+title: Information for participants
+permalink: /participants/
+---
+<div class="construction-banner" role="note">
+  <strong>This page is under construction.</strong> Information will be added as details are confirmed.
+</div>
+<section class="section">
+  <div class="wrap">
+    <h1 class="page-title">Information for participants</h1>
+    <p class="muted">Practical information for accepted participants.</p>
+
+    <div class="with-sidebar">
+      <nav class="sidebar" aria-label="On this page">
+        <p class="sidebar-label">On this page</p>
+        <ul>
+          {% for s in site.data.participants %}
+            <li><a href="#{{ s.id }}">{{ s.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+
+      <div class="sidebar-content">
+        {% for s in site.data.participants %}
+          <section id="{{ s.id }}" class="info-section">
+            <h2>{{ s.title }}</h2>
+            {% if s.content and s.content != "" %}
+              {{ s.content | markdownify }}
+            {% elsif s.hubs == nil %}
+              <p class="muted">Details coming soon.</p>
+            {% endif %}
+            {% if s.hubs %}
+              {% for h in s.hubs %}
+                <div class="card hub-info">
+                  <h3>{{ h[0] }}</h3>
+                  {% if h[1] and h[1] != "" %}{{ h[1] | markdownify }}{% else %}<p class="muted">Details coming soon.</p>{% endif %}
+                </div>
+              {% endfor %}
+            {% endif %}
+          </section>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Highlight the side-panel link for the section currently in view.
+  (function () {
+    var links = {};
+    document.querySelectorAll('.sidebar a').forEach(function (a) {
+      links[a.getAttribute('href').slice(1)] = a;
+    });
+    var sections = document.querySelectorAll('.info-section');
+    if (!('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          Object.values(links).forEach(function (a) { a.classList.remove('active'); });
+          if (links[e.target.id]) links[e.target.id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    sections.forEach(function (s) { obs.observe(s); });
+  })();
+</script>
