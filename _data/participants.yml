@@ -6,7 +6,12 @@
 #            "Details coming soon."
 #   hubs:    optional. Give it to show a separate block for each hub.
 #            Leave a hub's text empty ("") to show "Details coming soon."
+#   include: optional. A file in _includes/ to show after the content.
 # Anything committed here is visible to anyone who views the repository.
 - id: before-you-arrive
   title: "Before you arrive"
   content: ""
+- id: data
+  title: "Data"
+  content: ""
+  include: observations.html

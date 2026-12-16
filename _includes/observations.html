@@ -1,0 +1,31 @@
+{% assign obs = site.data.observations %}
+<h3 class="subhead">Observations</h3>
+<p>A collection of observational datasets is available on GLADE under <code>{{ obs.local.base }}</code>. Paths below are relative to that folder. Click a topic to see what's there.</p>
+{% for g in obs.local.groups %}
+  <details class="faq data-group">
+    <summary>{{ g.name }} <span class="muted">({{ g.datasets | size }})</span></summary>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Dataset</th><th>Frequency</th><th>Period</th><th>Location</th></tr></thead>
+        <tbody>
+          {% for d in g.datasets %}
+            <tr><td>{{ d.name }}</td><td>{{ d.frequency }}</td><td>{{ d.period }}</td><td>{% if d.path != "" %}<code>{{ d.path }}</code>{% endif %}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </details>
+{% endfor %}
+
+<h4 class="data-subhead">On GDEX</h4>
+<p>Widely used reanalyses are also available in full from NCAR's <a href="https://gdex.ucar.edu">Geoscience Data Exchange (GDEX)</a>, and on GLADE at the paths below.</p>
+<div class="table-wrap">
+  <table class="data-table">
+    <thead><tr><th>Dataset</th><th>Frequency</th><th>Period</th><th>Location</th></tr></thead>
+    <tbody>
+      {% for d in obs.gdex %}
+        <tr><td><a href="https://gdex.ucar.edu/datasets/{{ d.id }}/">{{ d.name }}</a> <span class="muted">({{ d.id }})</span></td><td>{{ d.frequency }}</td><td>{{ d.period }}</td><td><code>{{ d.path }}</code></td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>

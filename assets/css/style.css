@@ -174,3 +174,13 @@ a:hover { color: var(--accent-dark); }
 /* Hero link to the participants page */
 .hero-note { margin: 0 0 8px; }
 .hero-note a { color: #fff; font-weight: 600; }
+
+/* Data tables on the participants page */
+.data-subhead { font-size: 1rem; margin: 28px 0 8px; }
+.data-group summary .muted { font-weight: 400; }
+.table-wrap { overflow-x: auto; margin-top: 10px; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.data-table th, .data-table td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.data-table th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+.data-table td:nth-child(2), .data-table td:nth-child(3) { white-space: nowrap; }
+.data-table code, .info-section p code { font-size: 13px; background: var(--bg-alt); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }

@@ -1,0 +1,103 @@
+# Observational datasets listed in the Data section of the participants page.
+# "local" is the collection on GLADE. Each dataset's "path" is relative to
+# local.base; leave "path" empty to show nothing.
+# "gdex" lists widely used datasets on GDEX (https://gdex.ucar.edu).
+# Periods were read from the file names and time axes in December 2026.
+local:
+  base: "/glade/campaign/cgd/cas/observations/"
+  groups:
+    - name: "Surface temperature"
+      datasets:
+        - { name: "HadCRUT5 (ensemble mean)", frequency: "Monthly", period: "1850–2025", path: "tas/" }
+        - { name: "HadCRUT5 (full ensemble)", frequency: "Monthly", period: "1850–2024", path: "HadCRUT5_Ensemble/" }
+        - { name: "GISTEMP v4", frequency: "Monthly", period: "1880–2026", path: "tas/" }
+        - { name: "GISTEMP (full ensemble)", frequency: "Monthly", period: "1880–2020", path: "GISTEMP_Ensemble/" }
+        - { name: "Berkeley Earth", frequency: "Monthly", period: "1850–2024", path: "tas/" }
+        - { name: "Berkeley Earth (0.25° and 1° ensemble)", frequency: "Monthly", period: "1850–2025", path: "BEST_HighRes/" }
+        - { name: "DCENT (200-member ensemble)", frequency: "Monthly", period: "1850–2023", path: "tas/DCENT/" }
+        - { name: "HadISDH (land humidity and temperature)", frequency: "Monthly", period: "1973–2021", path: "HadISDH/" }
+        - { name: "GHCN-Daily (stations)", frequency: "Daily", period: "Varies by station", path: "GHCN-Daily/" }
+        - { name: "ISD (stations)", frequency: "Hourly", period: "1980–2025", path: "ISD/hourly/" }
+        - { name: "ISD Global Summary of the Day (stations)", frequency: "Daily", period: "1950–2021", path: "ISD/global-summary-of-the-day/" }
+    - name: "Sea surface temperature"
+      datasets:
+        - { name: "ERSST v5", frequency: "Monthly", period: "1854–2026", path: "sst/" }
+        - { name: "HadISST", frequency: "Monthly", period: "1870–2025", path: "sst/" }
+        - { name: "HadSST 4.2", frequency: "Monthly", period: "1850–2026", path: "sst/" }
+        - { name: "COBE-SST2", frequency: "Monthly", period: "1850–2025", path: "sst/" }
+        - { name: "DCENT SST", frequency: "Monthly", period: "1850–2024", path: "DCENT/" }
+        - { name: "OISST v2", frequency: "Daily / Monthly", period: "1981–2022 / 1981–2024", path: "sst/OISSTv2/" }
+        - { name: "HadISST2 (preliminary)", frequency: "Daily", period: "1948–2015", path: "sst/HadISST2/" }
+    - name: "Sea ice"
+      datasets:
+        - { name: "NOAA/NSIDC Climate Data Record v6 (NH and SH)", frequency: "Monthly", period: "1978–2026", path: "siconc/" }
+        - { name: "NSIDC Bootstrap and NASA Team (NH and SH)", frequency: "Monthly", period: "1978–2023", path: "siconc/" }
+        - { name: "COBE-SST2 sea ice", frequency: "Monthly", period: "1850–2025", path: "siconc/" }
+        - { name: "OISST v2 sea ice", frequency: "Monthly", period: "1981–2024", path: "sst/OISSTv2/Monthly/" }
+    - name: "Precipitation"
+      datasets:
+        - { name: "GPCP", frequency: "Monthly", period: "1979–2025", path: "pr/" }
+        - { name: "GPCP daily", frequency: "Daily", period: "1996–2022", path: "pr/GPCP_DAILY/" }
+        - { name: "GPCC", frequency: "Monthly", period: "1891–2025", path: "pr/" }
+        - { name: "CRU TS 4.05", frequency: "Monthly", period: "1901–2020", path: "pr/CRUTS/" }
+        - { name: "CPC Unified Gauge", frequency: "Daily", period: "1979–2025", path: "pr/CPC-GAUGE/" }
+        - { name: "CHIRPS v2", frequency: "Daily / Monthly", period: "1981–2024 / 1981–2022", path: "pr/CHIRPS/" }
+        - { name: "CMORPH", frequency: "Daily / Monthly", period: "1998–2021 / 1998–2020", path: "pr/CMORPH/" }
+        - { name: "MSWEP v2", frequency: "Daily", period: "1979–2020", path: "pr/MSWEPv2/" }
+        - { name: "TRMM 3B42 / 3B43", frequency: "Daily / Monthly", period: "1998–2013 / 1998–2014", path: "pr/TRMM/" }
+        - { name: "APHRODITE (Monsoon Asia)", frequency: "Daily", period: "1951–2007", path: "pr/APHRODITE/" }
+        - { name: "nClimGrid (NOAA NCEI, contiguous US)", frequency: "Daily / Monthly", period: "1951–2025", path: "pr/NCEI/" }
+        - { name: "PRISM (contiguous US)", frequency: "Daily", period: "2021–2022", path: "pr/PRISM/" }
+        - { name: "GHCN-Daily precipitation (stations)", frequency: "Daily", period: "Varies by station", path: "pr/GHCND/" }
+        - { name: "GHCN-Monthly v4 precipitation (stations)", frequency: "Monthly", period: "1697–2025", path: "GHCN_monthly/" }
+        - { name: "GPCP and MSWEP regridded to the CESM f09 grid", frequency: "Daily", period: "1979–2024", path: "pr/ON_F09_GRID/" }
+    - name: "Sea level pressure"
+      datasets:
+        - { name: "Trenberth SLP", frequency: "Monthly", period: "1899–2026", path: "psl/" }
+        - { name: "ERA-20C and ERA5 combined", frequency: "Monthly", period: "1900–2025", path: "ECMWF_reanalysis_comb/" }
+        - { name: "20th Century Reanalysis v3", frequency: "Monthly", period: "1836–2015", path: "psl/" }
+    - name: "Ocean"
+      datasets:
+        - { name: "ORAS5 dynamic sea level", frequency: "Monthly", period: "1958–2024", path: "zos/" }
+        - { name: "ORAS4 dynamic sea level", frequency: "Monthly", period: "1958–2017", path: "zos/" }
+        - { name: "ORAS5 depth of the 20°C isotherm", frequency: "Monthly", period: "1958–2024", path: "ORAS5/z20/" }
+    - name: "Reanalyses"
+      datasets:
+        - { name: "ERA5 (selected variables)", frequency: "Monthly", period: "1940–2024", path: "ERA5/mon/" }
+        - { name: "ERA5 on the CESM f09 grid (selected variables)", frequency: "Daily", period: "1950–2023", path: "ERA5/day_f09/" }
+        - { name: "ERA5-Land", frequency: "Monthly", period: "1981–2020", path: "ERA5-Land/" }
+        - { name: "ERA-20C", frequency: "Monthly", period: "1900–2010", path: "ERA20C/" }
+        - { name: "CERA-20C (10-member ensemble)", frequency: "Monthly", period: "1901–2010", path: "CERA20C/" }
+        - { name: "JRA-3Q (selected variables)", frequency: "Monthly / Daily", period: "1948–2024 / 1970–2024", path: "JRA3Q/" }
+        - { name: "MERRA-2 (selected variables)", frequency: "Monthly / Daily", period: "1980–2026 / 1980–2023", path: "MERRA2/" }
+        - { name: "NCEP–DOE Reanalysis 2", frequency: "Monthly", period: "1979–2024", path: "NCEP-Reanalysis-II/" }
+        - { name: "20th Century Reanalysis v3", frequency: "Monthly", period: "1806–2015", path: "C20Rv3/" }
+        - { name: "20th Century Reanalysis v2", frequency: "Monthly", period: "1871–2012", path: "C20Rv2/" }
+        - { name: "20th Century Reanalysis (earlier version)", frequency: "Monthly / Daily", period: "1851–2014", path: "C20R/" }
+    - name: "Radiation and stratospheric water vapor"
+      datasets:
+        - { name: "CERES EBAF TOA Ed4.2.1", frequency: "Monthly", period: "2000–2026", path: "CERES/" }
+        - { name: "CERES EBAF Surface Ed4.1", frequency: "Monthly", period: "2000–2022", path: "CERES/" }
+        - { name: "MLS water vapor", frequency: "Monthly", period: "2004–2022", path: "MLS/" }
+        - { name: "SWOOSH v2.6", frequency: "Monthly", period: "1984–2023", path: "SWOOSH/" }
+    - name: "Surface winds and air–sea fluxes"
+      datasets:
+        - { name: "SCOW (scatterometer climatology)", frequency: "Monthly climatology", period: "—", path: "SCOW/" }
+        - { name: "IFREMER winds and wind stress", frequency: "Daily", period: "1999–2009", path: "IFREMER/" }
+        - { name: "Large and Yeager fluxes and wind stress", frequency: "Monthly", period: "1949–2006", path: "LargeandYeager/" }
+    - name: "Land surface"
+      datasets:
+        - { name: "GLEAM v3.5 (evaporation, soil moisture)", frequency: "Monthly", period: "1980–2020", path: "GLEAM/" }
+        - { name: "TerraClimate (precipitation, PET)", frequency: "Monthly", period: "1979–2025", path: "TerraClimate/" }
+        - { name: "ESA CCI soil moisture", frequency: "Daily", period: "1978–2020", path: "ESA_CCI_SM/" }
+        - { name: "SMAP L4 soil moisture", frequency: "3-hourly", period: "2015–2020", path: "SMAP/" }
+        - { name: "FLUXCOM (energy and carbon fluxes)", frequency: "Daily", period: "1950–2016", path: "FluxCom/" }
+        - { name: "Leaf area index (GIMMS LAI4g, GLOBMAP)", frequency: "Monthly", period: "1982–2020", path: "LAI/" }
+        - { name: "FLUXNET2015 (flux towers)", frequency: "Sub-daily to annual", period: "Varies by site", path: "FLUXNET2015/" }
+        - { name: "AmeriFlux (flux towers)", frequency: "Sub-daily to annual", period: "Varies by site", path: "Ameriflux/" }
+        - { name: "PLUMBER2 (flux towers)", frequency: "Sub-daily", period: "Varies by site", path: "Plumber2/" }
+
+gdex:
+  - { name: "ERA5", id: "d633000", frequency: "Hourly", period: "1940–present", path: "/glade/campaign/collections/gdex/data/d633000/" }
+  - { name: "ERA5 monthly means", id: "d633001", frequency: "Monthly", period: "1940–present", path: "/glade/campaign/collections/gdex/data/d633001/" }
+  - { name: "JRA-3Q", id: "d640000", frequency: "6-hourly", period: "1947–present", path: "/glade/campaign/collections/gdex/data/d640000/" }
