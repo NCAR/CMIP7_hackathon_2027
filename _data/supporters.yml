@@ -23,4 +23,4 @@
 - name: "National Center for High-performance Computing (NCHC), Taiwan"
   logo: "logos/taipei_logo_new.png"
   fill: true   # very wide logo, so trim padding to keep the text legible
-  url: "https://www.nchc.org.tw/"
+  url: "https://www.nchc.org.tw/Home/ChangeLang?lang=2"   # switches the NCHC site to English, then opens its home page
