@@ -11,6 +11,14 @@
 - id: before-you-arrive
   title: "Before you arrive"
   content: ""
+- id: project-planning
+  title: "Project planning"
+  content: |
+    A key goal for the CLIVAR CMIP7 Hackathon is to evaluate observed trends and variability against CMIP7 models. Since there are many groups, it would be helpful to get a sense of what everyone is planning and to ensure groups do not overlap too much in their planned analyses.
+
+    When your group has a plan (even if it is preliminary) on the type of analysis you’d like to pursue, could you add it to the “Boulder Group Analyses” tab in [this sheet](https://docs.google.com/spreadsheets/d/1FHGoymBn7WtbByTy7BkFMD0vBWMBFuav/edit?gid=1052259756#gid=1052259756) (an example row is included as Group 99).
+
+    [Simpson and Shaw et al. (2026)](https://www.science.org/doi/10.1126/sciadv.adt8035) has a long list of existing CMIP6-era model-observational trend comparisons. It would be helpful to follow-up on these comparisons with CMIP7 data, hopefully in a group paper that can come out of this hackathon. If your group is following up on studies included in the Simpson and Shaw et al. (2026) paper, could you note your Group Number in the “Prioritized Follow-up Analyses” tab of [this sheet](https://docs.google.com/spreadsheets/d/1FHGoymBn7WtbByTy7BkFMD0vBWMBFuav/edit?gid=1052259756#gid=1052259756) (right hand side). Or, if you have additional fields or metrics that you feel should be incorporated into such a group paper, please add them in to this tab.
 - id: data
   title: "Data"
   content: |
