@@ -23,3 +23,9 @@
   title: "Data"
   content: |
     - [Observations](observations/): observational datasets on GLADE and GDEX
+- id: cmip-documentation
+  title: "CMIP documentation"
+  content: |
+    - [CMIP7 guidance for data users](https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Guidance_for_users/)
+    - [CMIP7 Rapid Evaluation Framework](https://dashboard.climate-ref.org/)
+    - [Information on submitting manuscripts to IPCC](https://www.wcrp-climate.org/news/wcrp-news/2472-ipcc-wg1-submitted-papers)
