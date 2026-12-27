@@ -77,6 +77,7 @@ local:
     - name: "Radiation and stratospheric water vapor"
       datasets:
         - { name: "CERES EBAF TOA Ed4.2.1", frequency: "Monthly", period: "2000–2026", path: "CERES/" }
+        - { name: "CERES EBAF TOA Ed4.2.1 global means (pre-computed)", frequency: "Monthly", period: "2000–2026", path: "CERES/CERES_EBAF-TOA_Ed4.2.1_globalmeans_200003-202610.nc" }
         - { name: "CERES EBAF Surface Ed4.1", frequency: "Monthly", period: "2000–2022", path: "CERES/" }
         - { name: "MLS water vapor", frequency: "Monthly", period: "2004–2022", path: "MLS/" }
         - { name: "SWOOSH v2.6", frequency: "Monthly", period: "1984–2023", path: "SWOOSH/" }
